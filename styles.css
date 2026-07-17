@@ -59,9 +59,9 @@ button{
     cursor:pointer;
 }
 
-.products{
-    padding:80px 40px;
-    text-align:center;
+.products{ 
+     display:flex;
+    justify-content centre gap 20 pixels flex wrap
 }
 
 .card{
